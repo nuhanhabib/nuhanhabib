@@ -30,7 +30,7 @@
 - 🏆 **Next Gen Ideathon 2025** finalist (Khabo Ki?)
 - 🎯 Open to **Research, Data Analytics & Software / Web Developer** roles
 - 📫 Reach me at **16nuhan@gmail.com**
-- 👤 Organization account **nuhaninfusionstech**
+- 👤 Organizations account **nuhaninfusionstech**
 
 <br clear="right" />
 
